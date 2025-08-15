@@ -1,0 +1,19 @@
+{
+  "name": "blog-sistemi-express",
+  "version": "1.0.0",
+  "description": "Basit Blog Sistemi (Express.js sürümü)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "blog",
+    "assignment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
